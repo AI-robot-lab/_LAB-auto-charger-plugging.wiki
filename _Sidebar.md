@@ -9,6 +9,7 @@
 ## Sprzęt i robot
 * [Bezpieczeństwo i kalibracja](Hardware-Safety)
 * [System percepcji i analizy obrazu](Perception‐System)
+* [Isaac Sim, Isaac Lab](Isaac-Sim)
 
 ## Dla programistów
 * [Przewodnik deweloperski](Developer-Guide)
