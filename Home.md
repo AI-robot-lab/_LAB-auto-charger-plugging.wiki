@@ -1,7 +1,7 @@
 # Unitree G1 - Charging Mission Wiki
 ---
 Witamy w dokumentacji projektu autonomicznego ładowania pojazdów elektrycznych. Projekt ten ma na celu opracowanie oprogramowania dla robota humanoidalnego Unitree G1 EDU, które pozwoli mu samodzielnie odnaleźć stację ładowania, pobrać wtyczkę i podłączyć ją do portu w pojeździe/krześle.
----
+
 ## Zakres projektu
 Projekt integruje cztery kluczowe dziedziny robotyki:
 
