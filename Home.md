@@ -10,8 +10,10 @@ Projekt integruje cztery kluczowe dziedziny robotyki:
 3.  **Manipulation (Manipulacja):** Planowanie ruchu ramion i sterowanie chwytakiem w celu precyzyjnego wykonania zadania.
 4.  **Mission Control (Kognicja):** Zarządzanie logiką całej operacji i koordynacja pozostałych modułów.
 
-<img width="1200" height="450" alt="image6" src="https://github.com/user-attachments/assets/f6b7f7f9-fb0d-4836-886f-b4ae6abcc56e" />
+<img width="900" height="300" alt="image6" src="https://github.com/user-attachments/assets/f6b7f7f9-fb0d-4836-886f-b4ae6abcc56e" />
 
+
+***
 
 ## Szybki start
 *   Jeśli dopiero zaczynasz pracę: przejdź do sekcji **[Instalacja i konfiguracja](Setup-Guide)**.
