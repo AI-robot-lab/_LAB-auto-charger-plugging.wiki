@@ -24,3 +24,6 @@ Uwaga: Isaac Lab nie posiada niezależnego graficznego interfejsu użytkownika; 
 ![unnamed(5)](https://github.com/user-attachments/assets/debe936f-279c-4a77-b4ff-dc47c5f890ee)
 
 ![unnamed(6)](https://github.com/user-attachments/assets/c25b14c8-cfb6-4237-8087-fcb4bbb78e62)
+
+[Ożywianie_wirtualnych_robotów.mp3](https://github.com/user-attachments/files/25161846/Ozywianie_wirtualnych_robotow.mp3)
+
