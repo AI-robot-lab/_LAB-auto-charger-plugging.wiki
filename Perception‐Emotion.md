@@ -170,4 +170,5 @@ Podcast
 
 Prezentacja
 
+[Affective_AI_Convergence_2025.pdf](https://github.com/user-attachments/files/25162111/Affective_AI_Convergence_2025.pdf)
 [AI_Vision_Zdrowie_Psychiczne.pdf](https://github.com/user-attachments/files/25161880/AI_Vision_Zdrowie_Psychiczne.pdf)
