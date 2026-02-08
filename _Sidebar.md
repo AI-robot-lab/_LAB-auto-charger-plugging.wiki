@@ -8,6 +8,7 @@
 
 ## Sprzęt i robot
 * [Bezpieczeństwo i kalibracja](Hardware-Safety)
+* [System percepcji i analizy obrazu](Perception‐System)
 
 ## Dla programistów
 * [Przewodnik deweloperski](Developer-Guide)
