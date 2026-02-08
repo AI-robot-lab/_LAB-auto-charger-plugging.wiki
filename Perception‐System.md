@@ -23,6 +23,8 @@ Robot Unitree G1 wyposażony jest w zestaw kamer, które dostarczają dane do sy
 ---
 
 
+***
+
 ## 2. Stos technologiczny (Tech Stack)
 
 Do analizy obrazu wykorzystujemy następujące biblioteki Pythonowe
@@ -66,10 +68,13 @@ Gotowy obraz trafia do modelu detekcji.
 
 > **💡 Pro Tip:** Odrzucamy detekcje z pewnością (`conf`) poniżej 0.6, aby uniknąć fałszywych alarmów (False Positives).
 
+
 ### Krok D: Ekstrakcja Punktu Centralnego (ROI Analysis)
+
 Mając Bounding Box, musimy zdecydować, w który punkt celować.
 
 1.  Obliczamy środek geometryczny ramki
+
     $$
     u_{center} = \frac{x_{min} + x_{max}}{2}, \quad v_{center} = \frac{y_{min} + y_{max}}{2}
     $$
