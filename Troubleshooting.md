@@ -4,7 +4,7 @@
 
 Ta strona zawiera listę najczęściej spotykanych problemów podczas pracy z projektem oraz sposoby ich rozwiązania. Zanim zgłosisz błąd (Issue) lub zapytasz na kanale dyskusyjnym, sprawdź, czy Twojego problemu nie ma na poniższej liście.
 
-
+---
 ## 1. Problemy ogólne z ROS 2
 
 ### Błąd: "Package 'mission_control' not found" lub "Command not found"
@@ -38,7 +38,7 @@ echo $ROS_DISTRO
 ```
 Powinna zwrócić `humble` lub `jazzy`.
 
-
+---
 ## 2. Problemy z siecią i połączeniem z robotem
 
 ### Robot nie odpowiada na ping
@@ -66,7 +66,7 @@ Powinna zwrócić `humble` lub `jazzy`.
     sudo ufw disable
     ```
 
-
+---
 ## 3. Problemy ze sprzętem Unitree G1
 
 ### Błąd: "SDK Init Failed" lub brak reakcji na sterowanie
@@ -84,8 +84,8 @@ Powinna zwrócić `humble` lub `jazzy`.
 1.  Zmień pozycję na "Home" (ręce blisko tułowia).
 2.  Wyłącz zasilanie silników i odczekaj 10-15 minut.
 
-
-## 4. Problemy z wizją (Perception)
+---
+## 4. Problemy z wizją (perception)
 
 ### Kamery RealSense nie publikują obrazu
 **Objawy:** `ros2 topic hz /camera/color/image_raw` nie zwraca żadnych danych.
@@ -105,7 +105,7 @@ Powinna zwrócić `humble` lub `jazzy`.
 1.  Zadbaj o równomierne oświetlenie stacji ładowania (unikaj ostrych cieni).
 2.  Skalibruj parametry ekspozycji kamery w pliku `config/camera_params.yaml` (zmniejsz exposure, jeśli obraz jest prześwietlony).
 
-
+---
 ## 5. Problemy z manipulacją (MoveIt)
 
 ### Błąd: "No motion plan found"
