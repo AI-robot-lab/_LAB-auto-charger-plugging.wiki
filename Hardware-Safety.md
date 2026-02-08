@@ -21,3 +21,6 @@ Przed uruchomieniem węzła `manipulation_node` należy wykonać procedury kalib
 
 1.  **Zero Calibration:** Wykonaj kalibrację zerową wszystkich stawów zgodnie z instrukcją producenta Unitree.
 2.  **Hand-Eye Calibration:** Jeśli pozycja kamery względem chwytaka uległa zmianie, należy przeprowadzić ponowną kalibrację, aby robot mógł poprawnie sięgać po przedmioty.
+
+[Unitree_G1.mp3](https://github.com/user-attachments/files/25161843/Unitree_G1.mp3)
+
