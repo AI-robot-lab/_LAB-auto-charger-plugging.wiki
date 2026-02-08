@@ -1,22 +1,19 @@
-Unitree G1 - Autonomous EV Charging Wiki
+# Unitree G1 - Charging Mission Wiki
 
-Witamy w oficjalnej dokumentacji projektu **AI Robot Lab** poświęconego autonomicznemu podłączaniu ładowarki pojazdów elektrycznych przez humanoidalnego robota Unitree G1 EDU.
+Witamy w dokumentacji projektu autonomicznego ładowania pojazdów elektrycznych. Projekt ten ma na celu opracowanie oprogramowania dla robota humanoidalnego Unitree G1 EDU, które pozwoli mu samodzielnie odnaleźć stację ładowania, pobrać wtyczkę i podłączyć ją do portu w pojeździe/krześle.
 
-## Struktura dokumentacji
-1. **[Sprzęt i bezpieczeństwo](Hardware)**  
-   *Podstawowe protokoły bezpieczeństwa, procedury zatrzymania awaryjnego i specyfikacje sprzętu G1.*
-2. **[Konfiguracja oprogramowania](Setup-Guide)**  
-   *Instrukcja instalacji ROS 2, Unitree SDK i zależności.*
-3. **[Architektura systemu](Architecture)**  
-   *Omówienie modułów percepcji, nawigacji, manipulacji i kontroli misji.*
-4. **[Uruchamianie wersji demonstracyjnej](Running-Demo)**  
-   *Jak uruchomić symulację w porównaniu z rzeczywistym działaniem robota.*
-5. **[Rozwiązywanie problemów](Troubleshooting)**  
-   *Typowe problemy z połączeniem Unitree, ROS 2 DDS i kalibracją wizji.*
+## Zakres projektu
+Projekt integruje cztery kluczowe dziedziny robotyki:
 
----
-### Critical Safety Warning
-**Przed uruchomieniem fizycznego robota Unitree G1:**
-*   Upewnij się, że pilot **Emergency Stop (E-Stop)** znajduje się w Twojej dłoni i jest sparowany.
-*   Nie zbliżaj się do obszaru roboczego robota, gdy węzły (nodes) `manipulation` są aktywne.
-*   Przed rozpoczęciem ładowania sprawdź, czy napięcie akumulatora wynosi powyżej 20%.
+1.  **Navigation (Nawigacja):** Autonomiczne przemieszczanie się robota od stacji dokującej do pojazdu z omijaniem przeszkód.
+2.  **Perception (Percepcja):** Wykrywanie uchwytu ładowarki oraz portu w samochodzie przy użyciu kamer i algorytmów wizyjnych.
+3.  **Manipulation (Manipulacja):** Planowanie ruchu ramion i sterowanie chwytakiem w celu precyzyjnego wykonania zadania.
+4.  **Mission Control (Kognicja):** Zarządzanie logiką całej operacji i koordynacja pozostałych modułów.
+
+## Szybki start
+*   Jeśli dopiero zaczynasz pracę: przejdź do sekcji **[Instalacja i konfiguracja](Setup-Guide)**.
+*   Jeśli chcesz zrozumieć, jak działa kod: zobacz **[Architektura systemu](Architecture)**.
+*   Jeśli pracujesz z fizycznym robotem: koniecznie przeczytaj **[Bezpieczeństwo i kalibracja](Hardware-Safety)**.
+
+## Wymagania systemowe
+Ten projekt jest budowany w oparciu o framework **ROS 2 Humble** lub **Jazzy**. Upewnij się, że Twój system operacyjny (Ubuntu) jest kompatybilny z tymi wersjami.
