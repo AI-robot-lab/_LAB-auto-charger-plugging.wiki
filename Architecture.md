@@ -15,28 +15,28 @@ Główna logika znajduje się w węźle `mission_manager`. Sekwencja działania 
 
 ## Opis pakietów (`Packages`)
 
-### mission_control
+### * mission_control
 *   **Rola:** "Mózg" robota.
 *   **Technologia:** Python State Machine.
 *   **Działanie:** Wysyła żądania (Action Goals) do niższych warstw i obsługuje sytuacje awaryjne (np. zgubienie celu wizyjnego).
 
-### perception
+### * perception
 *   **Rola:** Oczy robota.
 *   **Interfejs:** `Detect.action`
 *   **Wejście:** Strumień obrazu z kamery RealSense lub wbudowanej kamery Unitree.
 *   **Wyjście:** `geometry_msgs/PoseStamped` (pozycja obiektu w przestrzeni 3D).
 
-### navigation
+### * navigation
 *   **Rola:** Przemieszczanie bazy (nóg).
 *   **Interfejs:** `Navigate.action`
 *   **Działanie:** Wykorzystuje Unitree SDK do sterowania prędkością (`cmd_vel`) oraz unikania przeszkód na podstawie mapy lub odczytów lokalnych.
 
-### manipulation
+### * manipulation
 *   **Rola:** Sterowanie ramionami i chwytakiem.
 *   **Interfejs:** `Manipulate.action`
 *   **Logika:** Oblicza kinematykę odwrotną (`Inverse Kinematics`) dla zadań takich jak `grasp_handle` (chwyć) czy `insert_plug` (włóż).
 
-### charging_interfaces
+### * charging_interfaces
 Pakiet pomocniczy zawierający wyłącznie definicje wiadomości `.action` oraz `.msg`. Wszystkie powyższe pakiety zależą od tego modułu.
 
 ---
