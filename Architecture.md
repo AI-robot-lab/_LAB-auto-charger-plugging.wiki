@@ -1,14 +1,9 @@
 ---
-
-### 4. Architektura systemu (Architecture)
-*Tytuł strony: `Architecture`*
-
-```markdown
 # Architektura systemu
 
-Projekt wykorzystuje modułową architekturę ROS 2. Komunikacja między modułami odbywa się głównie za pomocą mechanizmu Action Servers, co pozwala na wykonywanie długotrwałych zadań (jak np. "idź do punktu X") z możliwością podglądu postępu i anulowania akcji.
+Projekt wykorzystuje modułową architekturę `ROS 2`. Komunikacja między modułami odbywa się głównie za pomocą mechanizmu `Action Servers`, co pozwala na wykonywanie długotrwałych zadań (jak np. "idź do punktu X") z możliwością podglądu postępu i anulowania akcji.
 
-## Przepływ sterowania (Workflow)
+## Przepływ sterowania (`Workflow`)
 Główna logika znajduje się w węźle `mission_manager`. Sekwencja działania wygląda następująco:
 
 1.  `NAV_TO_STATION` - Robot podchodzi do ściany z ładowarką.
@@ -18,7 +13,7 @@ Główna logika znajduje się w węźle `mission_manager`. Sekwencja działania 
 5.  `DETECT_PORT` - Lokalizacja gniazda w samochodzie.
 6.  `MANIPULATE_INSERT` - Precyzyjne włożenie wtyczki.
 
-## Opis pakietów (Packages)
+## Opis pakietów (`Packages`)
 
 ### mission_control
 *   **Rola:** "Mózg" robota.
@@ -39,8 +34,9 @@ Główna logika znajduje się w węźle `mission_manager`. Sekwencja działania 
 ### manipulation
 *   **Rola:** Sterowanie ramionami i chwytakiem.
 *   **Interfejs:** `Manipulate.action`
-*   **Logika:** Oblicza kinematykę odwrotną (Inverse Kinematics) dla zadań takich jak `grasp_handle` (chwyć) czy `insert_plug` (włóż).
+*   **Logika:** Oblicza kinematykę odwrotną (`Inverse Kinematics`) dla zadań takich jak `grasp_handle` (chwyć) czy `insert_plug` (włóż).
 
 ### charging_interfaces
 Pakiet pomocniczy zawierający wyłącznie definicje wiadomości `.action` oraz `.msg`. Wszystkie powyższe pakiety zależą od tego modułu.
+
 ---
