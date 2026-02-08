@@ -5,7 +5,7 @@ Praca z robotem humanoidalnym niesie ryzyko uszkodzenia sprzętu lub otoczenia. 
 ## Krytyczne zasady bezpieczeństwa
 
 ---
-1.  **E-Stop (Wyłącznik awaryjny):**
+1.  **E-Stop (wyłącznik awaryjny):**
     Pilot sterowania musi znajdować się zawsze w ręku operatora. W przypadku utraty stabilności lub nieplanowanego ruchu robota – natychmiast wciśnij przycisk awaryjny.
 
 2.  **Strefa bezpieczna:**
