@@ -27,3 +27,5 @@ Uwaga: Isaac Lab nie posiada niezależnego graficznego interfejsu użytkownika; 
 
 [Ożywianie_wirtualnych_robotów.mp3](https://github.com/user-attachments/files/25161846/Ozywianie_wirtualnych_robotow.mp3)
 
+[Robotics_Simulation_Deep_Dive.pdf](https://github.com/user-attachments/files/25161850/Robotics_Simulation_Deep_Dive.pdf)
+
