@@ -1,4 +1,6 @@
 ![MCP](https://github.com/user-attachments/assets/1d2294b1-604c-4f82-8b77-41fee1d4d7c1)
+[MCP_AI.mp3](https://github.com/user-attachments/files/25161801/MCP_AI.mp3)
+
 
 <html><head></head><body><h1>Ekosystem MCP</h1><h2>1. Nowa Era AI: Chatbot vs. Agent AI</h2><p>Tradycyjne chatboty przypominają genialnych uczonych zamkniętych w pokoju bez okien – posiadają ogromną wiedzę, ale są odizolowani od Twoich rzeczywistych narzędzi i danych. Nie mogą samodzielnie sprawdzić plików na Twoim dysku, przeanalizować bazy danych czy dokonać rezerwacji. <b>Model Context Protocol (MCP)</b> to otwarty standard, który burzy te mury, zmieniając chatboty w potężnych <b>Agentów AI</b>.</p><p>Kluczem do zrozumienia MCP jest analogia <b>„USB dla sztucznej inteligencji”</b>. Zanim standard USB stał się powszechny, podłączenie każdego urządzenia do komputera wymagało dedykowanych sterowników i unikalnych kabli. MCP pełni rolę takiego uniwersalnego portu. Wykorzystuje on język <b>JSON-RPC 2.0</b>, aby umożliwić dowolnemu modelowi AI (np. Claude) płynną komunikację z dowolnym narzędziem, bez konieczności pisania osobnego kodu dla każdej integracji.</p>
 
