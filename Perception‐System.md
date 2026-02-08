@@ -2,12 +2,13 @@
 
 Ta strona dokumentuje działanie pakietu `perception`. Moduł ten odpowiada za przetwarzanie danych wizyjnych w celu zlokalizowania uchwytu ładowarki (na stacji) oraz portu ładowania (w samochodzie). Całość logiki zaimplementowana jest w języku **Python** z wykorzystaniem bibliotek **OpenCV** oraz **PyTorch (YOLO)**.
 
+
 ## 1. Sprzęt i dane wejściowe (Hardware & Inputs)
 
 Robot Unitree G1 wyposażony jest w zestaw kamer, które dostarczają dane do systemu ROS 2.
 
-### Kamery wykorzystywane w projekcie:
-1.  **Kamera Główna (Head Camera):**
+### Kamery wykorzystywane w projekcie
+1.  **Kamera Główna (Head Camera)**
     *   **Typ:** RealSense D435i lub wbudowana Unitree Depth Camera.
     *   **Rola:** Globalna detekcja stacji ładowania i nawigacja podejściowa.
     *   **Topics:**
@@ -15,15 +16,16 @@ Robot Unitree G1 wyposażony jest w zestaw kamer, które dostarczają dane do sy
         *   Depth: `/camera/head/aligned_depth_to_color/image_raw`
         *   Camera Info: `/camera/head/camera_info` (niezbędne do rzutowania 2D->3D).
 
-2.  **Kamera w Nadgarstku (Wrist Camera - opcjonalnie):**
+2.  **Kamera w Nadgarstku (Wrist Camera - opcjonalnie)**
     *   **Rola:** Precyzyjne naprowadzanie końcówki (End-Effector) w ostatniej fazie wkładania wtyczki.
     *   **Zaleta:** Eliminuje problem okluzji (zasłaniania widoku przez własne ramię robota).
 
 ---
 
+
 ## 2. Stos technologiczny (Tech Stack)
 
-Do analizy obrazu wykorzystujemy następujące biblioteki Pythonowe:
+Do analizy obrazu wykorzystujemy następujące biblioteki Pythonowe
 
 | Biblioteka | Wersja (zalecana) | Zastosowanie |
 | :--- | :--- | :--- |
@@ -34,6 +36,7 @@ Do analizy obrazu wykorzystujemy następujące biblioteki Pythonowe:
 | **SciPy** | Najnowsza | Zaawansowane obliczenia przestrzenne (Rotation matrices). |
 
 ---
+
 
 ## 3. Potok przetwarzania (Processing Pipeline)
 
@@ -66,7 +69,7 @@ Gotowy obraz trafia do modelu detekcji.
 ### Krok D: Ekstrakcja Punktu Centralnego (ROI Analysis)
 Mając Bounding Box, musimy zdecydować, w który punkt celować.
 
-1.  Obliczamy środek geometryczny ramki:
+1.  Obliczamy środek geometryczny ramki
     $$
     u_{center} = \frac{x_{min} + x_{max}}{2}, \quad v_{center} = \frac{y_{min} + y_{max}}{2}
     $$
@@ -100,7 +103,9 @@ Wynik to wektor
 
 $P_{cam} = [X_{cam}, Y_{cam}, Z_{metric}]$.
 
+
 ### Krok F: Transformacja Układów Współrzędnych (TF2)
+
 Kamera "widzi" punkt względem siebie (np. "pół metra przed soczewką"). Robot musi wiedzieć, gdzie ten punkt jest względem jego stóp lub tułowia, aby zaplanować ruch.
 
 Używamy biblioteki **TF2**, aby przeliczyć punkt:
@@ -109,7 +114,9 @@ Używamy biblioteki **TF2**, aby przeliczyć punkt:
 
 Operacja ta mnoży wektor $P_{cam}$ przez macierz transformacji robota w danej chwili.
 
+
 ### Krok G: Filtracja Czasowa (Temporal Smoothing)
+
 Detekcja z klatki na klatkę może drgać (Jitter) o kilka milimetrów. Jeśli wyślemy takie dane bezpośrednio do ramienia robota, silniki będą wpadać w wibracje.
 
 Stosujemy **Filtr Dolnoprzepustowy (Low-Pass Filter)** lub **Średnią Kroczącą (Moving Average)** na wyjściowym wektorze pozycji:
@@ -117,6 +124,7 @@ Stosujemy **Filtr Dolnoprzepustowy (Low-Pass Filter)** lub **Średnią Krocząc�
 $$
 P_{final} = \alpha \cdot P_{current} + (1 - \alpha) \cdot P_{previous}
 $$
+
 
 Gdzie $\alpha$ (np. 0.2) to współczynnik wygładzania. Mniejsza wartość = płynniejszy ruch, ale większe opóźnienie.
 
@@ -126,6 +134,7 @@ Gdzie $\alpha$ (np. 0.2) to współczynnik wygładzania. Mniejsza wartość = p�
 ## 4. Przykłady implementacji (Code Snippets)
 
 Poniżej znajdują się fragmenty kodu Python, które można znaleźć w `perception/src/detector_node.py`.
+
 
 ### Przykład 1: Odbiór obrazu i konwersja (ROS -> OpenCV)
 
@@ -152,6 +161,7 @@ class ImageProcessor(Node):
         except Exception as e:
             self.get_logger().error(f'CV Bridge error: {e}')
 ```
+
 
 ### Przykład 2: Detekcja z użyciem YOLOv8
 
@@ -186,23 +196,30 @@ def detect_objects(self, cv_image):
 
 Podczas pracy z wizją komputerową w robotyce, najczęściej napotkasz te problemy:
 
+
 ### 1. Oświetlenie i refleksy
+
 *   **Problem:** Samochody są lakierowane i silnie odbijają światło. Kamery głębi (Depth) często zwracają `NaN` (brak danych) na czarnych lub błyszczących powierzchniach. Nawet błyszcząca podłoga będzie powodować błędy.
 *   **Rozwiązanie:**
     *   Stosowanie filtrów polaryzacyjnych na obiektywie.
     *   Algorytmiczne uzupełnianie dziur w mapie głębi (Depth Inpainting).
 
+
 ### 2. Przesunięcie czasowe (Time Sync)
+
 *   **Problem:** Robot rusza się szybko. Obraz RGB przychodzi z opóźnieniem względem mapy głębi.
 *   **Rozwiązanie:** Używaj `message_filters.ApproximateTimeSynchronizer` w ROS 2, aby upewnić się, że przetwarzasz parę RGB+Depth z tego samego momentu.
 
+
 ### 3. Układy współrzędnych (frames)
+
 *   **Problem:** Kamera podaje pozycję `(X, Y, Z)` względem soczewki kamery (`camera_link`), ale ramię robota potrzebuje pozycji względem tułowia (`torso_link`).
 *   **Rozwiązanie:** Musisz użyć **TF2 (Transform Library)**, aby przeliczyć współrzędne:
     ```python
     # Pseudo-kod transformacji
     target_in_torso = tf_buffer.transform(target_in_camera, 'torso_link')
     ```
+
 
 ---
 
