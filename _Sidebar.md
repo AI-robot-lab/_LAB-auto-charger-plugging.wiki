@@ -3,7 +3,7 @@
 * [Architektura systemu](Architecture)
 
 ## Pierwsze kroki
-* [Instalacja i konfiguracja](Setup-Guide)
+* [Instalacja i konfiguracja](Setup‐Guide)
 * [Uruchamianie projektu](Running-Demo)
 
 ## Sprzęt i Robot
