@@ -1,1 +1,2 @@
-![emocje](https://github.com/user-attachments/assets/846b6bb7-18b8-4dce-8034-34df5a6011e8)
+
+![emocje](https://github.com/user-attachments/assets/0c8e659c-b250-49af-aca9-f05315983971)
