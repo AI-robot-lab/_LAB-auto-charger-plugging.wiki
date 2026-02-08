@@ -2,7 +2,7 @@
 
 Ten dokument stanowi kompletny zbiór zasad i dobrych praktyk obowiązujących w projekcie Unitree G1 Charging Mission. Celem tych wytycznych jest zapewnienie czytelności kodu, łatwości jego utrzymania oraz bezproblemowej integracji modułów tworzonych przez różne osoby.
 
-## 1. Cykl pracy z systemem kontroli wersji (Git Workflow)
+## 1. Cykl pracy z systemem kontroli wersji (git workflow)
 
 W projekcie stosujemy uproszczony model Git Flow.
 
@@ -45,7 +45,7 @@ source ~/ros2_ws/install/setup.bash
 code .
 ```
 
-## 3. Standardy kodu ROS 2 (Best Practices)
+## 3. Standardy kodu ROS 2
 
 ### Ogólne zasady
 1.  **Logowanie:** Nigdy nie używaj `print()` (Python) ani `std::cout` (C++). Używaj systemowych loggerów ROS 2. Pozwala to na filtrowanie logów i zapisywanie ich do plików, a także dodaje znaczniki czasu.
