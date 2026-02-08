@@ -9,10 +9,10 @@
 ## Sprzęt i robot
 * [Bezpieczeństwo i kalibracja](Hardware-Safety)
 * [System percepcji i analizy obrazu](Perception‐System)
-** [Systemy rozpoznawania twarzy](Perception‐Face)
-** [Systemy rozpoznawania emocji](Perception‐Emotion)
-** [Systemy śledzenia ruchu](Perception‐eye)
-** [Systemy śledzenia wzroku](Perception‐eye)
+   * [Systemy rozpoznawania twarzy](Perception‐Face)
+   * [Systemy rozpoznawania emocji](Perception‐Emotion)
+   * [Systemy śledzenia ruchu](Perception‐eye)
+   * [Systemy śledzenia wzroku](Perception‐eye)
 * [Isaac Sim, Isaac Lab](Isaac-Sim)
 
 ## Logika i inteligencja
@@ -22,6 +22,10 @@
 * [Przewodnik podstawowy](Developer-Guide-Short)
 * [Przewodnik deweloperski](Developer-Guide)
 * [Rozwiązywanie problemów](Troubleshooting)
+
+
+***
+
 
 ## Psychometria interakcji HRI
 * [Kwestionariusze](Psychometry‐about)
