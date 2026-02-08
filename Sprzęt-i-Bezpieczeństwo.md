@@ -1,4 +1,4 @@
-# Hardware & Safety Protocols
+# Sprzęt i Bezpieczeństwo
 Kluczowa strona dla każdego, kto dotyka fizycznego robota.
 
 ## Procedury awaryjne
