@@ -1,4 +1,4 @@
-# System Percepcji i Analizy Obrazu
+# System percepcji i analizy obrazu
 
 Ta strona dokumentuje działanie pakietu `perception`. Moduł ten odpowiada za przetwarzanie danych wizyjnych w celu zlokalizowania uchwytu ładowarki (na stacji) oraz portu ładowania (w samochodzie). Całość logiki zaimplementowana jest w języku **Python** z wykorzystaniem bibliotek **OpenCV** oraz **PyTorch (YOLO)**.
 
@@ -65,11 +65,14 @@ Gotowy obraz trafia do modelu detekcji.
 
 ### Krok D: Ekstrakcja Punktu Centralnego (ROI Analysis)
 Mając Bounding Box, musimy zdecydować, w który punkt celować.
+
 1.  Obliczamy środek geometryczny ramki:
     $$
     u_{center} = \frac{x_{min} + x_{max}}{2}, \quad v_{center} = \frac{y_{min} + y_{max}}{2}
     $$
+
 2.  **Region of Interest (ROI):** Nie pobieramy głębi tylko z jednego piksela $(u, v)$, ponieważ może on być "martwy" (wartość 0) lub przekłamany (szum).
+
 3.  **Median Filtering:** Pobieramy mały wycinek z mapy głębi (np. kwadrat 5x5 pikseli wokół środka) i obliczamy **medianę** (funkcja `np.nanmedian`). Ignorujemy wartości 0 i `NaN`. To daje nam solidną odległość $Z_{raw}$.
 
 ### Krok E: Rzutowanie 2D $\to$ 3D (Deprojection)
@@ -80,17 +83,22 @@ Dane potrzebne z tematu `camera_info` (Macierz Intrinsic $K$):
 *   $c_x, c_y$: Punkt główny (Principal Point / Optical Center).
 
 Wzory:
+
 $$
 Z_{metric} = Z_{raw} / 1000.0 \quad (\text{konwersja mm na metry})
 $$
+
 $$
 X_{cam} = \frac{(u_{center} - c_x) \cdot Z_{metric}}{f_x}
 $$
+
 $$
 Y_{cam} = \frac{(v_{center} - c_y) \cdot Z_{metric}}{f_y}
 $$
 
-Wynik to wektor $P_{cam} = [X_{cam}, Y_{cam}, Z_{metric}]$.
+Wynik to wektor
+
+$P_{cam} = [X_{cam}, Y_{cam}, Z_{metric}]$.
 
 ### Krok F: Transformacja Układów Współrzędnych (TF2)
 Kamera "widzi" punkt względem siebie (np. "pół metra przed soczewką"). Robot musi wiedzieć, gdzie ten punkt jest względem jego stóp lub tułowia, aby zaplanować ruch.
