@@ -17,6 +17,7 @@
 
 ## Logika i inteligencja
 * [Tworzenie agenta AI](Cognition‐agent)
+* [Model Context Protocol (MCP)](Cognition‐MCP)
 
 ## Dla programistów
 * [Przewodnik podstawowy](Developer-Guide-Short)
