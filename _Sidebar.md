@@ -13,6 +13,8 @@
    * [Systemy rozpoznawania emocji](Perception‐Emotion)
    * [Systemy śledzenia ruchu](Perception‐eye)
    * [Systemy śledzenia wzroku](Perception‐eye)
+      * [Markery dysfunkcji neurologicznej](Perception‐neuro)
+
 * [Isaac Sim, Isaac Lab](Isaac-Sim)
 
 ## Logika i inteligencja
