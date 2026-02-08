@@ -18,7 +18,8 @@ Przebieg interakcji
 Uwaga: Isaac Lab nie posiada niezależnego graficznego interfejsu użytkownika; działa w ramach silnika Isaac Sim.
 
 ***
-![unnamed(2)](https://github.com/user-attachments/assets/f0791ca9-8e3a-4147-9453-f2787bfdc5d3)
+
+![Nvidia_0a](https://github.com/user-attachments/assets/0b567af1-dfdd-4974-8f20-a74756d0174c)
 
 ![unnamed(5)](https://github.com/user-attachments/assets/debe936f-279c-4a77-b4ff-dc47c5f890ee)
 
