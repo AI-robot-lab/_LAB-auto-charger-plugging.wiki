@@ -5,10 +5,11 @@ Witamy w dokumentacji projektu autonomicznego ładowania pojazdów elektrycznych
 ## Zakres projektu
 Projekt integruje cztery kluczowe dziedziny robotyki:
 
-1.  **Navigation (Nawigacja):** Autonomiczne przemieszczanie się robota od stacji dokującej do pojazdu z omijaniem przeszkód.
-2.  **Perception (Percepcja):** Wykrywanie uchwytu ładowarki oraz portu w samochodzie przy użyciu kamer i algorytmów wizyjnych.
-3.  **Manipulation (Manipulacja):** Planowanie ruchu ramion i sterowanie chwytakiem w celu precyzyjnego wykonania zadania.
-4.  **Mission Control (Kognicja):** Zarządzanie logiką całej operacji i koordynacja pozostałych modułów.
+1.  **Perception (Percepcja):** Wykrywanie uchwytu ładowarki oraz portu w samochodzie przy użyciu kamer i algorytmów wizyjnych.
+2.  **Mission Control (Kognicja):** Zarządzanie logiką całej operacji i koordynacja pozostałych modułów.
+3.  **Navigation (Nawigacja):** Autonomiczne przemieszczanie się robota od stacji dokującej do pojazdu z omijaniem przeszkód.
+4.  **Manipulation (Manipulacja):** Planowanie ruchu ramion i sterowanie chwytakiem w celu precyzyjnego wykonania zadania.
+
 
 <img width="600" height="250" alt="image6" src="https://github.com/user-attachments/assets/f6b7f7f9-fb0d-4836-886f-b4ae6abcc56e" />
 
