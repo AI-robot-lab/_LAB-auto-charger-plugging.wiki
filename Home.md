@@ -1,8 +1,8 @@
-🤖 Unitree G1 - Autonomous EV Charging Wiki
+Unitree G1 - Autonomous EV Charging Wiki
 
 Witamy w oficjalnej dokumentacji projektu **AI Robot Lab** poświęconego autonomicznemu podłączaniu ładowarki pojazdów elektrycznych przez humanoidalnego robota Unitree G1 EDU.
 
-## 📚 Struktura dokumentacji
+## Struktura dokumentacji
 1. **[Sprzęt i bezpieczeństwo] (Hardware)**  
    *Podstawowe protokoły bezpieczeństwa, procedury zatrzymania awaryjnego i specyfikacje sprzętu G1.*
 2. **[Konfiguracja oprogramowania](Setup-Guide)**  
@@ -15,7 +15,7 @@ Witamy w oficjalnej dokumentacji projektu **AI Robot Lab** poświęconego autono
    *Typowe problemy z połączeniem Unitree, ROS 2 DDS i kalibracją wizji.*
 
 ---
-### ⚠️ Critical Safety Warning
+### Critical Safety Warning
 **Przed uruchomieniem fizycznego robota Unitree G1:**
 *   Upewnij się, że pilot **Emergency Stop (E-Stop)** znajduje się w Twojej dłoni i jest sparowany.
 *   Nie zbliżaj się do obszaru roboczego robota, gdy węzły (nodes) `manipulation` są aktywne.
