@@ -17,7 +17,7 @@ Projekt integruje cztery kluczowe dziedziny robotyki:
 ***
 
 ## Szybki start
-*   Jeśli dopiero zaczynasz pracę: przejdź do sekcji **[Instalacja i konfiguracja](Setup-Guide)**.
+*   Jeśli dopiero zaczynasz pracę: przejdź do sekcji **[Instalacja i konfiguracja](Setup‐Guide)**.
 *   Jeśli chcesz zrozumieć, jak działa kod: zobacz **[Architektura systemu](Architecture)**.
 *   Jeśli pracujesz z fizycznym robotem: koniecznie przeczytaj **[Bezpieczeństwo i kalibracja](Hardware-Safety)**.
 
