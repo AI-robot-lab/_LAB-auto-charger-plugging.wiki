@@ -1,4 +1,4 @@
-## Strona Główna
+## Strona główna
 * [Strona startowa](Home)
 * [Architektura systemu](Architecture)
 
@@ -6,7 +6,7 @@
 * [Instalacja i konfiguracja](Setup‐Guide)
 * [Uruchamianie projektu](Running-Demo)
 
-## Sprzęt i Robot
+## Sprzęt i robot
 * [Bezpieczeństwo i kalibracja](Hardware-Safety)
 
 ## Dla programistów
