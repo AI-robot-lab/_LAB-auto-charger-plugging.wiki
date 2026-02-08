@@ -165,6 +165,9 @@ C3D | Wideo | Aplikacje robotyczne (kompaktowy rozmiar) | 76 | C3D | 0.33M param
 
 <h2>Dodatki</h2>
 Podcast
+
 [Komputery_czytają_emocje.mp3](https://github.com/user-attachments/files/25162097/Komputery_czytaja_emocje.mp3)
-Prezentacja 
+
+Prezentacja
+
 [AI_Vision_Zdrowie_Psychiczne.pdf](https://github.com/user-attachments/files/25161880/AI_Vision_Zdrowie_Psychiczne.pdf)
