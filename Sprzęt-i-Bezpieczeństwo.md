@@ -1,4 +1,4 @@
-# Sprzęt i Bezpieczeństwo
+# Hardware
 Kluczowa strona dla każdego, kto dotyka fizycznego robota.
 
 ## Procedury awaryjne
